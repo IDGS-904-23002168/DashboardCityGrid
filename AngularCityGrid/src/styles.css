@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+
+  --color-oscuro-sidebar: #0b191e;
+  --color-oscuro-sidebar-hover: #142930;
+  --color-texto-sidebar-mute: #718e97;
+  --color-teal-principal: #00a4a6;
+  --color-fondo-app: #f4f7f6;
+  --color-verde-ok: #10b981;
+  --color-naranja-warning: #f59e0b;
+  --color-rojo-danger: #ef4444;
+}
+
+/* Estilos de base adicionales */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-fondo-app);
+  margin: 0;
+}
